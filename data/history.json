@@ -5213,6 +5213,39 @@
           "views_total": 1140907
         }
       }
+    },
+    {
+      "date": "2026-12-22",
+      "platforms": {
+        "facebook": {
+          "error": "not configured",
+          "followers": null,
+          "ok": false,
+          "views_28d": null,
+          "views_total": null
+        },
+        "instagram": {
+          "error": "not configured",
+          "followers": null,
+          "ok": false,
+          "views_28d": null,
+          "views_total": null
+        },
+        "tiktok": {
+          "error": "not configured",
+          "followers": null,
+          "ok": false,
+          "views_28d": null,
+          "views_total": null
+        },
+        "youtube": {
+          "error": null,
+          "followers": 708,
+          "ok": true,
+          "views_28d": null,
+          "views_total": 1141089
+        }
+      }
     }
   ]
 }
